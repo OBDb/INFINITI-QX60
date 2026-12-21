@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     QX60_ODO: 40548
   response: 76306620E01009E64
+- expected_values:
+    QX60_ODO: 45103
+  response: 76306620E0100B02F
+- expected_values:
+    QX60_ODO: 45104
+  response: 76306620E0100B030
+- expected_values:
+    QX60_ODO: 45105
+  response: 76306620E0100B031
