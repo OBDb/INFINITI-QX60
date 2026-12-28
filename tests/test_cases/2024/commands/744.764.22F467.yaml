@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     QX60_ECT: 88
   response: 7640462F46780
+- expected_values:
+    QX60_ECT: null
+  response: 7640462F467FE
