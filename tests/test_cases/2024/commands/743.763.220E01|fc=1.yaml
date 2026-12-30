@@ -4,29 +4,11 @@ test_cases:
     QX60_ODO: 40543
   response: 76306620E01009E5F
 - expected_values:
-    QX60_ODO: 40544
-  response: 76306620E01009E60
-- expected_values:
-    QX60_ODO: 40545
-  response: 76306620E01009E61
-- expected_values:
-    QX60_ODO: 40546
-  response: 76306620E01009E62
-- expected_values:
-    QX60_ODO: 40547
-  response: 76306620E01009E63
-- expected_values:
-    QX60_ODO: 40548
-  response: 76306620E01009E64
-- expected_values:
     QX60_ODO: 45103
   response: 76306620E0100B02F
 - expected_values:
-    QX60_ODO: 45104
-  response: 76306620E0100B030
+    QX60_ODO: 48067
+  response: 76306620E0100BBC3
 - expected_values:
-    QX60_ODO: 45105
-  response: 76306620E0100B031
-- expected_values:
-    QX60_ODO: 45998
-  response: 76306620E0100B3AE
+    QX60_ODO: 48077
+  response: 76306620E0100BBCD
