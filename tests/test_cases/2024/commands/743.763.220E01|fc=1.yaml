@@ -7,5 +7,5 @@ test_cases:
     QX60_ODO: 48126
   response: 76306620E0100BBFE
 - expected_values:
-    QX60_ODO: 48165
-  response: 76306620E0100BC25
+    QX60_ODO: 48410
+  response: 76306620E0100BD1A
