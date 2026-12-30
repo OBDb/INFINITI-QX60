@@ -10,6 +10,9 @@ test_cases:
     QX60_TP_RL: 33
   response: '76304620E2884'
 - expected_values:
+    QX60_TP_RL: 34
+  response: '76304620E2888'
+- expected_values:
     QX60_TP_RL: 35
   response: 76304620E288C
 - expected_values:
