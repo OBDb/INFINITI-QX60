@@ -4,11 +4,8 @@ test_cases:
     QX60_ODO: 40543
   response: 76306620E01009E5F
 - expected_values:
-    QX60_ODO: 45103
-  response: 76306620E0100B02F
+    QX60_ODO: 48126
+  response: 76306620E0100BBFE
 - expected_values:
-    QX60_ODO: 48067
-  response: 76306620E0100BBC3
-- expected_values:
-    QX60_ODO: 48077
-  response: 76306620E0100BBCD
+    QX60_ODO: 48165
+  response: 76306620E0100BC25

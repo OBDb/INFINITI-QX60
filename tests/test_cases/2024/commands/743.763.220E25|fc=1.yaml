@@ -13,5 +13,8 @@ test_cases:
     QX60_TP_FR: 35
   response: 76304620E258C
 - expected_values:
+    QX60_TP_FR: 36
+  response: '76304620E2590'
+- expected_values:
     QX60_TP_FR: 37
   response: '76304620E2594'
